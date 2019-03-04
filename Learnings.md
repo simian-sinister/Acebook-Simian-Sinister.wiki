@@ -1,6 +1,10 @@
-Collective Learnings
+**Collective Learnings**
+* Ruby on Rails.
+* Agile Framework Scrum.
+* Work in a team.
 
-Individuals Learnings
+
+**Individuals Learnings**
 
 * Kwaku Ankobia
 
