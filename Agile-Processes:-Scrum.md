@@ -26,3 +26,4 @@ The person that facilitate the process. He is a servant leader. He facilitates t
 **The Sprint Retro** is a moment to search for improvements, giving feedback to each other so we can do better next time. This is also an opportunity to reflect on the implementation of the Scrum itself.
 
 ![image](https://imgur.com/Ka2LGAc)
+![https://imgur.com/Ka2LGAc](https://imgur.com/Ka2LGAc)
