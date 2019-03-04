@@ -5,13 +5,14 @@ Scrum encourages teams to learn through experiences, self-organize while working
 The Scrum framework is composed of:
 
 * 3 Roles:
-**The product owner**
+
+**The product owner** 
 The person that defines the goals. The list of all the goals, or specifications, or user stories are called the **Product Backlog**, this list can be discussed and updated collectively with the whole team.
 
-**The development team **
+**The development team ** 
 This team focuses on how to do the list of goals, they understand, estimate and select collaboratively a part of the Product Backlog to do during a sprint: the **Sprint Log**.
 
-**The scrum master **
+**The scrum master ** 
 The person that facilitate the process. He is a servant leader. He facilitates the collaboration between all stakeholders, he is responsible for running the meetings, doing the reporting and providing individual support.
 
 * 4 ceremonies:
