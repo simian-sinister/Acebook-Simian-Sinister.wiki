@@ -24,3 +24,21 @@ The person that facilitate the process. He is a servant leader. He facilitates t
 **The Sprint Review** is a moment to showcase what has been achieved, to define what is “done” using metrics, tests, code review. Also to celebrate.
 
 **The Sprint Retro** is a moment to search for improvements, giving feedback to each other so we can do better next time. This is also an opportunity to reflect on the implementation of the Scrum itself.
+
+
+We ran sprints of 2 days, we organised them with the following schedules:
+
+Day 1
+* 9:30 - 30 minutes - Sprint Planning
+* 13:45 - 10 minutes - Sprint Standup 
+* 16:45 - 10 minutest - Sprint Standup
+
+
+Day 2
+* 9:30 - 10 minutes - Sprint Standup 
+* 13:45 - 10 minutes - Sprint Standup
+* 16:30 - 15 minutes - Sprint Review
+* 16:45 - 15 minutes - Sprint Retro
+
+ 
+
