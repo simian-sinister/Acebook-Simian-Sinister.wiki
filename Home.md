@@ -1,8 +1,8 @@
 Welcome to the Acebook Simian Sinister wiki!
 
-Click on the right to explore our processes, technology stacks and learnings =>.
+To explore our processes, technology stacks and learnings, click on the right.
 
-Find the following information on our README:
+To find the following information, go to our README:
 * Project description
 * Installation instructions for local development	
 * Instructions on how to run tests
