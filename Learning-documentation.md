@@ -25,7 +25,7 @@ Sprint 4
 * Kwaku Ankobia
 
 * Adrien Fabre
-  * I have started with Rails, it helped me to understand the big picture from the frontend using CSS and the backend using ActiveRecord. I also perceive how handy and fast it could be to develop with this framework once we are used to its structure and conventions.
+  * Using Rails, it helped me to understand the big picture from the frontend using CSS and the backend using ActiveRecord. I also perceive how handy and fast it could be to develop with this framework once we are used to its structure and conventions.
   * I developed a deeper understanding of the Scrum process, I perceived how it helps to narrow down the collective focus and supports our ability to co-create and learn methodically.
 
 * Luca Fruzza
