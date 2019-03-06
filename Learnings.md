@@ -25,6 +25,7 @@ Sprint 4
 * Kwaku Ankobia
 
 * Adrien Fabre
+* * I developed a deeper understanding of the Scrum process, I perceived how it helps to narrow down the collective focus and supports our ability to co-create and learn.
 
 * Luca Fruzza
 
