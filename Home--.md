@@ -9,4 +9,3 @@ To find the following information, go to our README:
 * Instructions on how to contribute to the project	
 * Instructions on how to deploy the app
 * A link to the app in production
-* A link to the team's shared learning documentation	
