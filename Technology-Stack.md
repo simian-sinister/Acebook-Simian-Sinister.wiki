@@ -14,7 +14,7 @@
 * [Code Climate](https://codeclimate.com/) For velocity metrics.
 
 **Best Practices**
-* Protected Master Branch Setup
+* Protected Master and Dev Branch Setup
 * Truncating Tables After Every Test on Active Record
 
 **Deployment**
