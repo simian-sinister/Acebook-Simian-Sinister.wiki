@@ -1,6 +1,7 @@
 **Ruby on Rails**
 * [Devise Gem](https://github.com/plataformatec/devise) Flexible authentication solution for Rails.
 * [PostgreSQL](https://www.postgresql.org/) For the database.
+* [Active Storage](https://github.com/rails/rails/tree/master/activestorage) For picture uploads.
 
 **Tests**
 * [Rspec](http://rspec.info/) Behaviour Driven Development for Ruby.
