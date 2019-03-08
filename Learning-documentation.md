@@ -16,20 +16,9 @@ Sprint 3
 * Strengthening our processes Scrum and TDD using Git wiki to record our learnings and Trello to record our progress and responsibilities.
 
 Sprint 4 
-* .
+* Strengthening a better decision-making process at every standup meeting. 
+* Learning about how to manage pictures download with Active Storage and their deployment. 
 * 
-* 
 
-**Individuals Learnings**
 
-* Kwaku Ankobia
-
-* Adrien Fabre
-  * Using Rails, it helped me to understand the big picture from the frontend using CSS and the backend using ActiveRecord. I also perceive how handy and fast it could be to develop with this framework once we are used to its structure and conventions.
-  * I developed a deeper understanding of the Scrum process, I perceived how it helps to narrow down the collective focus and supports our ability to co-create and learn methodically.
-
-* Luca Fruzza
-
-* Elliot  Jennings
-
-* Vaith Schmitz
+Learning documentation per feature. 
